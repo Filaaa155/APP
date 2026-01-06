@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kvízová aplikace</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Kvízová aplikace</h1>
+
+    <div id="quiz-container">
+      <div id="question"></div>
+      <ul id="answers"></ul>
+      <button id="next-btn" disabled>Další otázka</button>
+    </div>
+
+    <div id="result-container" class="hidden">
+      <h2>Výsledek</h2>
+      <p id="score"></p>
+      <button id="restart-btn">Spustit znovu</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

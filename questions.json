@@ -1,0 +1,37 @@
+[
+  {
+    "question": "Jaký je hlavní jazyk pro vývoj webových aplikací na straně klienta?",
+    "answers": ["Python", "C++", "JavaScript", "PHP"],
+    "correct": 2
+  },
+  {
+    "question": "Co znamená zkratka HTML?",
+    "answers": [
+      "HyperText Markup Language",
+      "HighText Machine Language",
+      "Hyper Transfer Main Language",
+      "Home Tool Markup Language"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Který prvek se používá k vložení JavaScriptu do HTML?",
+    "answers": ["<script>", "<js>", "<javascript>", "<code>"],
+    "correct": 0
+  },
+  {
+    "question": "Kdy vznikl jazyk JavaScript?",
+    "answers": ["1991", "1995", "2000", "2005"],
+    "correct": 1
+  },
+  {
+    "question": "Co znamená zkratka CSS?",
+    "answers": ["Cascading Style Sheets", "Comercial sushi selling"],
+    "correct": 0
+  },
+  {
+    "question": "Jaký protokol se používá pro HTML?",
+    "answers": ["SSH", "VoIP", "HTTP"],
+    "correct": 2
+  }
+]
